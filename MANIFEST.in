@@ -1,0 +1,6 @@
+recursive-include docs *
+recursive-include scripts *
+recursive-include filebeat *
+include README.md
+include LICENSE
+include requirements.txt

@@ -1,0 +1,69 @@
+2025-12-14 05:48:11,906 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 88b4809507bee0552e908a60de54ad82
+2025-12-14 05:48:57,504 | INFO | user-service | DESKTOP-TR8UES7 | issued user id f9ea9e3601a6b13cbf7d96a214b91716
+2025-12-14 05:48:57,573 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 407776ca44b87311b4c1b9998a02a546
+2025-12-14 05:48:57,573 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 407776ca44b87311b4c1b9998a02a546
+2025-12-14 05:49:56,346 | INFO | user-service | DESKTOP-TR8UES7 | issued user id cea0d77772e9c7ebff56e3b03820afb9
+2025-12-14 05:49:56,486 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 1198f40557ec1812f139de9867765f39
+2025-12-14 05:49:56,487 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 1198f40557ec1812f139de9867765f39
+2025-12-14 05:57:30,357 | INFO | user-service | DESKTOP-TR8UES7 | issued user id f87c421a5783d24fe507c20e3a792a98
+2025-12-14 05:57:30,370 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id f87c421a5783d24fe507c20e3a792a98
+2025-12-14 05:57:30,454 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 05:57:30,459 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 05:57:30,462 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 05:57:30,468 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 05:57:30,478 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 05:57:30,505 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 0217c0120e95d564b9e7422d698b2c47
+2025-12-14 05:57:30,505 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 0217c0120e95d564b9e7422d698b2c47
+2025-12-14 05:57:52,845 | INFO | user-service | DESKTOP-TR8UES7 | issued user id be0a8ca57a8b9ed2eacb4d8086d76f1a
+2025-12-14 05:57:52,870 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id be0a8ca57a8b9ed2eacb4d8086d76f1a
+2025-12-14 05:57:53,096 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 05:57:53,124 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 05:57:53,132 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 05:57:53,159 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 05:57:53,198 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 05:57:53,300 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 20748e31c51a6b8a8edb9a5857e2b77f
+2025-12-14 05:57:53,301 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 20748e31c51a6b8a8edb9a5857e2b77f
+2025-12-14 06:01:08,306 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 294ef5e6696c15243470d4ee3ad16b7e
+2025-12-14 06:01:08,329 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 294ef5e6696c15243470d4ee3ad16b7e
+2025-12-14 06:01:08,424 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 06:01:08,430 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:01:08,436 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:01:08,441 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 06:01:08,451 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:01:08,452 | INFO | subscriber | DESKTOP-TR8UES7 | received payload payload
+2025-12-14 06:01:08,471 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 0cd2128aab3244413d2fba6f8d4305c5
+2025-12-14 06:01:08,472 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 0cd2128aab3244413d2fba6f8d4305c5
+2025-12-14 06:01:31,627 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 0d8a60432567a2f9f33dcf5ea8a15c26
+2025-12-14 06:01:31,652 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 0d8a60432567a2f9f33dcf5ea8a15c26
+2025-12-14 06:01:31,848 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 06:01:31,862 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:01:31,869 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:01:31,878 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 06:01:31,901 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:01:31,901 | INFO | subscriber | DESKTOP-TR8UES7 | received payload payload
+2025-12-14 06:01:31,942 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 4c80aba6e5041ed5bc4250a44a22123e
+2025-12-14 06:01:31,942 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 4c80aba6e5041ed5bc4250a44a22123e
+2025-12-14 06:02:26,441 | INFO | user-service | DESKTOP-TR8UES7 | issued user id f22450acdc54eff28e6cc230bd551a8f
+2025-12-14 06:02:26,452 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id f22450acdc54eff28e6cc230bd551a8f
+2025-12-14 06:02:26,574 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 06:02:26,583 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:26,586 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:02:26,595 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 06:02:26,605 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:26,611 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:02:26,633 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:26,634 | INFO | subscriber | DESKTOP-TR8UES7 | received payload payload
+2025-12-14 06:02:26,661 | INFO | user-service | DESKTOP-TR8UES7 | issued user id c5cd21cbec9a84bff1b41f247b4b80d0
+2025-12-14 06:02:26,661 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id c5cd21cbec9a84bff1b41f247b4b80d0
+2025-12-14 06:02:46,038 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 510ca4f6e55472d9b44210e504b9880a
+2025-12-14 06:02:46,058 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 510ca4f6e55472d9b44210e504b9880a
+2025-12-14 06:02:46,235 | ERROR | publisher | DESKTOP-TR8UES7 | detected duplicate client id usage: dup-id
+2025-12-14 06:02:46,252 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:46,260 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:02:46,272 | WARNING | publisher | DESKTOP-TR8UES7 | publisher idle for 2.40 seconds
+2025-12-14 06:02:46,286 | INFO | publisher | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:46,291 | INFO | publisher | DESKTOP-TR8UES7 | publishing to lab/leds/state
+2025-12-14 06:02:46,331 | INFO | subscriber | DESKTOP-TR8UES7 | connecting to broker broker.emqx.io
+2025-12-14 06:02:46,331 | INFO | subscriber | DESKTOP-TR8UES7 | received payload payload
+2025-12-14 06:02:46,376 | INFO | user-service | DESKTOP-TR8UES7 | issued user id 747fbbd56691adcc9307bc9a69fed0cb
+2025-12-14 06:02:46,377 | ERROR | user-service | DESKTOP-TR8UES7 | duplicate client id 747fbbd56691adcc9307bc9a69fed0cb

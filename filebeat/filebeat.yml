@@ -1,0 +1,13 @@
+﻿filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - ${PWD}/logs/searchmarket.log
+    fields:
+      service: searchmarket
+    fields_under_root: true
+
+output.elasticsearch:
+  hosts: ["http://localhost:9200"]
+  username: "elastic"
+  password: "changeme"

@@ -1,0 +1,9 @@
+[run]
+omit =
+    tests/*
+    venv/*
+source = src/searchmarket
+branch = True
+
+[report]
+show_missing = True

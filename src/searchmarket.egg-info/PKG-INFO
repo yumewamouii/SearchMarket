@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: searchmarket
+Version: 0.1.0
+Summary: FastAPI service for collecting Russian market reviews
+Home-page: https://github.com/your-github-handle/searchmarket
+Author: User
+Author-email: user@example.com
+License: MIT
+Project-URL: Documentation, https://searchmarket.readthedocs.io
+Project-URL: Source, https://github.com/your-github-handle/searchmarket
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: fastapi==0.115.2
+Requires-Dist: uvicorn[standard]==0.23.2
+Requires-Dist: paho-mqtt==1.6.1
+Requires-Dist: requests==2.31.0
+Requires-Dist: numpy==1.26.4
+Requires-Dist: pytest==7.4.4
+Requires-Dist: coverage==7.3.2
+Requires-Dist: sphinx==7.2.6
+Requires-Dist: sphinx-rtd-theme==1.3.0
+Requires-Dist: python-dotenv==1.0.1
+Requires-Dist: pydantic==2.6.4
+Requires-Dist: httpx==0.26.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license
+Dynamic: license-file
+Dynamic: project-url
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
